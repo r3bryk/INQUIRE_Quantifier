@@ -2,7 +2,7 @@
 
 ## Description
 
-`INQUIRE_Quantifier.py` is a comprehensive quantitative data processing script designed for GC×GC/LC-MS workflows. It performs multi-step data transformation, including:
+`INQUIRE_Quantifier.py` is a comprehensive quantitative data processing script designed for GC×GC-MS workflows. It performs multi-step data transformation, including:
 
 - Median ratio calculations for feature filtering
 - Total component area recalculation based on spectral intensities
